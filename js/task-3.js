@@ -1,4 +1,4 @@
-checkForSpam(message){
+function checkForSpam(message){
     if (message.toLowerCase().includes("spam".toLowerCase()) || message.toLowerCase().includes("sale".toLowerCase())) {
         return true;
     }

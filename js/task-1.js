@@ -1,4 +1,4 @@
-makeTransaction(quantity, pricePerDroid, customerCredits){
+function makeTransaction(quantity, pricePerDroid, customerCredits){
     const totalPrice = pricePerDroid * quantity;
     if (totalPrice > customerCredits) {
         return "Insufficient funds!";
